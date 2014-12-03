@@ -1,0 +1,31 @@
+# Release Plan
+
+The farther out a release is on this plan, the more flexible and vague are the goals.
+
+## Iterated Dynamics 1.0
+
+* do some more code cleanup, but not any radical restructuring:
+ * replace use of char* strings with `std::string`
+ * eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment
+ * replace int 0/1 with `bool`
+ * name all the magic values with enums or `const`s
+* fix the [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
+* eliminate the use of curses in the X11 version
+* get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
+* change all references from 'fractint' to 'iterated dynamics', except when talking about history
+* eliminate 286/287, 386/387, 486/487 and pentium code paths
+* automated regression suite based on reference images
+* use C++11, but no boost
+
+## Iterated Dynamics 2.0
+* allow use of boost
+* replace homebrew formula parser with one based on Boost.Spirit
+* replace crazy homebrew complex types/math with C++ `std::complex<>`
+* replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
+* recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
+* lots of automated testing needed here to ensure that the math isn't messed up.  Maybe a clang refactoring tool could do some of the transformations.  Not sure.
+
+## Iterated Dynamics 3.0
+* switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
+* replace the major CGA text window options screens with wxWidgets dialogs
+* switch to OpenGL for all pixel and primitive rendering operations
