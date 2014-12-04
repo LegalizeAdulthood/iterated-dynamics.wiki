@@ -9,6 +9,9 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment
  * replace int 0/1 with `bool`
  * name all the magic values with enums or `const`s
+ * split multiple declarations (`int i, j;`) into multiple single declarations (`int i; int j;`)
+ * localize variable declarations to their first use
+ * localize variables to `for` and `if` scope
 * fix the [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
 * eliminate the use of curses in the X11 version
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
