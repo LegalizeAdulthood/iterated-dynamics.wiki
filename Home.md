@@ -28,6 +28,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * allow use of boost
 * replace homebrew formula parser with one based on Boost.Spirit
 * replace crazy homebrew complex types/math with C++ `std::complex<>`
+* eliminate integer math code?
 * replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
 * recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
 * lots of automated testing needed here to ensure that the math isn't messed up.  Maybe a clang refactoring tool could do some of the transformations.  Not sure.
