@@ -20,7 +20,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * eliminate 286/287, 386/387, 486/487 and pentium code paths
 * automated regression suite based on reference images
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
-* clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)
+* ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * use C++11, but no [boost](http://www.boost.org)
 
 ## Iterated Dynamics 2.0
