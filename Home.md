@@ -18,7 +18,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * eliminate the use of curses in the X11 version
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
 * change all references from 'fractint' to 'iterated dynamics', except when talking about history
-* eliminate 286/287, 386/387, 486/487 and pentium code paths
+* ~~eliminate 286/287, 386/387, 486/487 and pentium code paths~~
 * automated regression suite based on reference images
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
