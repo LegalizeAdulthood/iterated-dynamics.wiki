@@ -8,7 +8,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * replace chained multiple assignments with multiple single assignments
  * replace use of `char*` strings with `std::string`
  * eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment
- * replace `int 0/1` with `bool`
+ * ~~replace `int 0/1` with `bool`~~
  * name all the magic values with enums or `const`s
  * split multiple declarations (`int i, j;`) into multiple single declarations (`int i; int j;`)
  * localize variable declarations to their first use
@@ -16,6 +16,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * initialize all variables
  * ~~replace `(void)` argument lists with empty argument lists `()`~~
  * replace C-style casts with C++ cast operators
+ * eliminate unnecessary `struct` decorations on types
 * fix these issues from codeplex:
  * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
  * [buffer overrun bug](http://iteratedynamics.codeplex.com/workitem/11)
