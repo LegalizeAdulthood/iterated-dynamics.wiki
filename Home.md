@@ -15,6 +15,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * localize variables to `for` and `if` scope
  * initialize all variables
  * ~~replace `(void)` argument lists with empty argument lists `()`~~
+ * replace C-style casts with C++ cast operators
 * fix these issues from codeplex:
  * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
  * [buffer overrun bug](http://iteratedynamics.codeplex.com/workitem/11)
