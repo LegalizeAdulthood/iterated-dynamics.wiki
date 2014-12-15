@@ -31,6 +31,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * use C++11, but no [boost](http://www.boost.org)
+ * exception: allow unit testing with use Boost.Test, but don't use Boost in the implementation.  Rationale: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
 
 ## Iterated Dynamics 2.0
 * allow use of boost
