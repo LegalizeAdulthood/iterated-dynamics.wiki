@@ -14,7 +14,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * split multiple declarations (`int i, j;`) into multiple single declarations (`int i; int j;`)
  * localize variable declarations to their first use
  * localize variables to `for` and `if` scope
- * initialize all variables
+ * ~~initialize all variables~~
  * ~~replace `(void)` argument lists with empty argument lists `()`~~
  * replace C-style casts with C++ cast operators
  * ~~eliminate unnecessary `struct` decorations on types~~
