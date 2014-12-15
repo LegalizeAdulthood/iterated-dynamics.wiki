@@ -6,7 +6,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 
 * do some more code cleanup, but not any radical restructuring:
  * replace single-line `/* */` comments with `//` comments
- * replace chained multiple assignments with multiple single assignments
+ * ~~replace chained multiple assignments with multiple single assignments~~
  * replace use of `char*` strings with `std::string`
  * eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment
  * ~~replace `int 0/1` with `bool`~~
