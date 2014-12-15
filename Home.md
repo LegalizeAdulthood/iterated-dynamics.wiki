@@ -27,15 +27,15 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
 * change all references from 'fractint' to 'iterated dynamics', except when talking about history
 * ~~eliminate 286/287, 386/387, 486/487 and pentium code paths~~
-* automated regression suite based on reference images
+* automated regression suite based on reference images from the DOS version
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * use C++11, but no [boost](http://www.boost.org)
- * exception: allow unit testing with use Boost.Test, but don't use Boost in the implementation.  Rationale: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
+ * **exception**: allow unit testing with use [Boost.Test](http://user.xmission.com/~legalize/boost.test/), but don't use Boost in the implementation.  **Rationale**: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
 
 ## Iterated Dynamics 2.0
 * allow use of boost
-* replace homebrew formula parser with one based on Boost.Spirit
+* replace homebrew formula parser with one based on [Boost.Spirit](http://www.boost.org/doc/libs/1_57_0/libs/spirit/doc/html/index.html)
 * replace crazy homebrew complex types/math with C++ `std::complex<>`
 * eliminate integer math code?
 * replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
