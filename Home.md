@@ -18,7 +18,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * ~~replace `(void)` argument lists with empty argument lists `()`~~
  * replace C-style casts with C++ cast operators
  * eliminate unnecessary `struct` decorations on types
- * write numeric constants directly instead of casting
+ * ~~write numeric constants directly instead of casting~~
 * fix these issues from codeplex:
  * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
  * [buffer overrun bug](http://iteratedynamics.codeplex.com/workitem/11)
