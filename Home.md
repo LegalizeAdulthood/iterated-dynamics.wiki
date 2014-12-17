@@ -31,6 +31,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * automated regression suite based on reference images from the DOS version
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
+* replace Driver `struct` with an interface and derived classes
 * use C++11, but no [boost](http://www.boost.org)
  * **exception**: allow unit testing with use [Boost.Test](http://user.xmission.com/~legalize/boost.test/), but don't use Boost in the implementation.  **Rationale**: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
 
