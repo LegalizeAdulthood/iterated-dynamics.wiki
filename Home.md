@@ -20,6 +20,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * ~~eliminate unnecessary `struct` decorations on types~~
  * ~~write numeric constants directly instead of casting~~
  * replace use of `malloc` and `free` with standard library containers
+ * eliminate use of `MemoryAlloc` and `memory.cpp`
  * replace fixed-size arrays with `std::vector`
 * fix these issues from codeplex:
  * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
