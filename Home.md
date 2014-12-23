@@ -1,5 +1,7 @@
 # [Download Beta 5](http://iteratedynamics.codeplex.com/releases/view/25662)
 
+This is the current release as a Windows Installer package.
+
 # Release Plan
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
