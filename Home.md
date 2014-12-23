@@ -1,4 +1,4 @@
-# [Download Beta 5](http://iteratedynamics.codeplex.com/releases/view/25662)
+# [Download Beta 5](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/fractint-21-00-beta-5)
 
 This is the current release as a Windows Installer package.
 
