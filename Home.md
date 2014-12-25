@@ -9,6 +9,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 ## Iterated Dynamics 1.0
 
 * do some more code cleanup, but not any radical restructuring:
+ * ~~convert from C to C++~~
  * ~~replace single-line `/* */` comments with `//` comments~~
  * ~~replace chained multiple assignments with multiple single assignments~~
  * replace use of `char*` strings with `std::string`
