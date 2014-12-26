@@ -13,7 +13,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * ~~replace single-line `/* */` comments with `//` comments~~
  * ~~replace chained multiple assignments with multiple single assignments~~
  * replace use of `char*` strings with `std::string`
- * eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment
+ * ~~eliminate crazy memory casting/aliasing that was done because of impoverished DOS execution environment~~
  * ~~replace `int 0/1` with `bool`~~
  * name all the magic values with enums or `const`s
  * split multiple declarations (`int i, j;`) into multiple single declarations (`int i; int j;`)
@@ -24,8 +24,8 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * replace C-style casts with C++ cast operators
  * ~~eliminate unnecessary `struct` decorations on types~~
  * ~~write numeric constants directly instead of casting~~
- * replace use of `malloc` and `free` with standard library containers
- * eliminate use of `MemoryAlloc` and `memory.cpp`
+ * ~~replace use of `malloc` and `free` with standard library containers~~
+ * ~~eliminate use of `MemoryAlloc` and `memory.cpp`~~
  * replace fixed-size arrays with `std::vector`
 * fix these issues from codeplex:
  * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
