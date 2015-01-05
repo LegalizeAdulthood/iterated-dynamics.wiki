@@ -27,6 +27,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * ~~replace use of `malloc` and `free` with standard library containers~~
  * ~~eliminate use of `MemoryAlloc` and `memory.cpp`~~
  * replace fixed-size arrays with `std::vector`
+ * remove debug flag code
 * eliminate integer math code?
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 * restore mouse support
