@@ -27,9 +27,8 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * ~~replace use of `malloc` and `free` with standard library containers~~
  * ~~eliminate use of `MemoryAlloc` and `memory.cpp`~~
  * replace fixed-size arrays with `std::vector`
-* fix these issues from codeplex:
- * [aspect ratio bug](http://iteratedynamics.codeplex.com/workitem/12)
- * [buffer overrun bug](http://iteratedynamics.codeplex.com/workitem/11)
+* eliminate integer math code?
+* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 * restore mouse support
 * eliminate the use of curses in the X11 version
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
@@ -45,14 +44,17 @@ The farther out a release is on this plan, the more flexible and vague are the g
 
 ## Iterated Dynamics 2.0
 * allow use of boost
-* replace homebrew formula parser with one based on [Boost.Spirit](http://www.boost.org/doc/libs/1_57_0/libs/spirit/doc/html/index.html)
-* replace crazy homebrew complex types/math with C++ `std::complex<>`
-* eliminate integer math code?
-* replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
-* recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
-* lots of automated testing needed here to ensure that the math isn't messed up.  Maybe a clang refactoring tool could do some of the transformations.  Not sure.
+* switch to OpenGL for all pixel and primitive rendering operations
+* switch UI from polling to event-driven
+* switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
 
 ## Iterated Dynamics 3.0
-* switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
 * replace the major CGA text window options screens with wxWidgets dialogs
-* switch to OpenGL for all pixel and primitive rendering operations
+* replace crazy homebrew complex types/math with C++ `std::complex<>`
+* replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
+* lots of automated testing needed here to ensure that the math isn't messed up.  Maybe a clang refactoring tool could do some of the transformations.  Not sure.
+
+## Iterated Dynamics 4.0
+* replace homebrew formula parser with one based on [Boost.Spirit](http://www.boost.org/doc/libs/1_57_0/libs/spirit/doc/html/index.html)
+* recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
+* recast existing fractal types as GPU shaders
