@@ -46,6 +46,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 
 ## Iterated Dynamics 2.0
 * allow use of boost
+* separate UI from business logic
 * switch to OpenGL for all pixel and primitive rendering operations
 * switch UI from polling to event-driven
 * switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
