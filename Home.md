@@ -41,6 +41,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * replace Driver `struct` with an interface and derived classes
 * replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.
 * deprecate legacy parameters:
+ * `textsafe`
  * `tplus`
  * `noninterlaced`
  * `maxcolorres`
