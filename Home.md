@@ -31,7 +31,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * eliminate integer math code?
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 * restore mouse support
-* eliminate the use of curses in the X11 version
+* ~~eliminate the use of curses in the X11 version~~
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
 * change all references from 'fractint' to 'iterated dynamics', except when talking about history
 * ~~eliminate 286/287, 386/387, 486/487 and pentium code paths~~
