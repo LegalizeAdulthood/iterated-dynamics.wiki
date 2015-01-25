@@ -50,6 +50,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * `iterincr`
  * `tweaklzw`
  * `minstack`
+ * `video`
  * `askvideo`
  * `printer`
  * `printfile`
