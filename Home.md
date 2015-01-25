@@ -40,6 +40,28 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * replace Driver `struct` with an interface and derived classes
 * replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.
+* deprecate legacy parameters:
+ * `tplus`
+ * `noninterlaced`
+ * `maxcolorres`
+ * `pixelzoom`
+ * `warn`
+ * `gif87a`
+ * `iterincr`
+ * `tweaklzw`
+ * `minstack`
+ * `askvideo`
+ * `printer`
+ * `printfile`
+ * `rleps`
+ * `colorps`
+ * `epsf`
+ * `title`
+ * `translate`
+ * `plotstyle`
+ * `halftone`
+ * `linefeed`
+ * `comport`
 * [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
 * use C++11, but no [boost](http://www.boost.org)
  * **exception**: allow unit testing with use [Boost.Test](http://user.xmission.com/~legalize/boost.test/), but don't use Boost in the implementation.  **Rationale**: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
