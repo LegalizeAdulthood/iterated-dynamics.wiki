@@ -85,3 +85,9 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * replace homebrew formula parser with one based on [Boost.Spirit](http://www.boost.org/doc/libs/1_57_0/libs/spirit/doc/html/index.html)
 * recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
 * recast existing fractal types as GPU shaders
+
+## Related Links
+
+* [Syntopia: Reaction-Diffusion Systems](http://blog.hvidtfeldts.net/index.php/2012/08/reaction-diffusion-systems/)
+* [Duffing Attractor](http://paulbourke.net/fractals/duffing/)
+* [generative art links](http://blog.hvidtfeldts.net/index.php/generative-art-links/)
