@@ -6,7 +6,7 @@ This is the current release as a Windows Installer package.
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## Iterated Dyncmics 1.0
+## Iterated Dyncmics 1.0 (2024?)
 
 * reconstitute Windows installer package with CPack
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
