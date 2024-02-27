@@ -9,6 +9,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 ## Iterated Dyncmics 1.0
 
 * reconstitute Windows installer package with CPack
+* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 
 ## Iterated Dynamics 1.1
 
@@ -33,7 +34,6 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * replace fixed-size arrays with `std::vector`
  * remove debug flag code
 * eliminate integer math code?
-* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 * restore mouse support
 * ~~eliminate the use of curses in the X11 version~~
 * get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
@@ -44,6 +44,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * replace Driver `struct` with an interface and derived classes
 * replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.
+* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.1)
 * deprecate legacy parameters:
  * `textsafe`
  * `tplus`
