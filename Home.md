@@ -6,9 +6,13 @@ This is the current release as a Windows Installer package.
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## Iterated Dynamics 1.0
+## Iterated Dyncmics 1.0
 
-* do some more code cleanup, but not any radical restructuring:
+* reconstitute Windows installer package with CPack
+
+## Iterated Dynamics 1.1
+
+* Incorporate code cleanups from other branches, but not any radical restructuring:
  * ~~convert from C to C++~~
  * ~~replace single-line `/* */` comments with `//` comments~~
  * ~~replace chained multiple assignments with multiple single assignments~~
@@ -65,8 +69,6 @@ The farther out a release is on this plan, the more flexible and vague are the g
  * `linefeed`
  * `comport`
 * [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
-* use C++11, but no [boost](http://www.boost.org)
- * **exception**: allow unit testing with use [Boost.Test](http://user.xmission.com/~legalize/boost.test/), but don't use Boost in the implementation.  **Rationale**: don't cripple ourselves without a testing framework, but don't make too radical a change in the code base for this release
 
 ## Iterated Dynamics 2.0
 * allow use of boost
