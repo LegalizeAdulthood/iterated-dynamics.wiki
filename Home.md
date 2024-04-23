@@ -46,29 +46,28 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.1)
 * deprecate legacy parameters:
- * `textsafe`
- * `tplus`
- * `noninterlaced`
- * `maxcolorres`
- * `pixelzoom`
- * `warn`
- * `gif87a`
- * `iterincr`
- * `tweaklzw`
- * `minstack`
- * `video`
- * `askvideo`
- * `printer`
- * `printfile`
- * `rleps`
- * `colorps`
- * `epsf`
- * `title`
- * `translate`
- * `plotstyle`
- * `halftone`
- * `linefeed`
- * `comport`
+  * `askvideo`
+  * ~~`colorps`~~
+  * ~~`comport`~~
+  * ~~`epsf`~~
+  * `gif87a`
+  * ~~`halftone`~~
+  * `iterincr`
+  * ~~`linefeed`~~
+  * ~~`maxcolorres`~~
+  * `minstack`
+  * ~~`noninterlaced`~~
+  * ~~`pixelzoom`~~
+  * ~~`printer`~~
+  * ~~`printfile`~~
+  * ~~`rleps`~~
+  * ~~`textsafe`~~
+  * ~~`title`~~
+  * ~~`tplus`~~
+  * ~~`translate`~~
+  * ~~`tweaklzw`~~
+  * `warn`
+  * `video`
 * [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
 
 ## Iterated Dynamics 2.0
