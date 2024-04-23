@@ -43,7 +43,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * ~~clean report from [cppcheck](http://cppcheck.sourceforge.net/)~~
 * ~~clean report from [clang static analyzer](http://clang-analyzer.llvm.org/)~~
 * replace Driver `struct` with an interface and derived classes
-* replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.
+* ~~replace monolithic `externs.h` and `prototyp.h` with module-oriented headers.~~
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.1)
 * deprecate legacy parameters:
   * `askvideo`
