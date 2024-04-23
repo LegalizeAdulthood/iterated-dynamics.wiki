@@ -71,7 +71,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
 
 ## Iterated Dynamics 2.0
-* allow use of boost
+* ~~allow use of boost~~
 * separate UI from application logic
 * switch to OpenGL for all pixel and primitive rendering operations
 * switch UI from polling to event-driven
