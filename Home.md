@@ -52,7 +52,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
   * ~~`epsf`~~
   * ~~`gif87a`~~
   * ~~`halftone`~~
-  * `iterincr`
+  * ~~`iterincr`~~
   * ~~`linefeed`~~
   * ~~`maxcolorres`~~
   * `minstack`
