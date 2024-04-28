@@ -50,7 +50,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
   * ~~`colorps`~~
   * ~~`comport`~~
   * ~~`epsf`~~
-  * `gif87a`
+  * ~~`gif87a`~~
   * ~~`halftone`~~
   * `iterincr`
   * ~~`linefeed`~~
