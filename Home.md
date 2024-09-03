@@ -1,15 +1,10 @@
-# [Download Beta 5](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/fractint-21-00-beta-5)
+# [Download Version 1.0](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.0.0)
 
-This is the current release as a Windows Installer package.
+This is the current release provided as a Windows Installer package and ZIP file.
 
 # Release Plan
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
-
-## Iterated Dynamics 1.0 (September, 2024)
-
-* reconstitute Windows installer package with CPack
-* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.0)
 
 ## Iterated Dynamics 1.1
 
