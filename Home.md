@@ -16,10 +16,7 @@ The farther out a release is on this plan, the more flexible and vague are the g
   * replace C-style casts with C++ cast operators
   * replace fixed-size arrays with `std::vector`
   * remove debug flag code
-* eliminate integer math code?
 * restore mouse support
-* restore sound support
-* get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
 * fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.1)
 * deprecate legacy parameters:
   * `askvideo`
@@ -33,6 +30,9 @@ The farther out a release is on this plan, the more flexible and vague are the g
 * switch to OpenGL for all pixel and primitive rendering operations
 * switch UI from polling to event-driven
 * switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
+* eliminate integer math code?
+* restore sound support
+* get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
 
 ## Iterated Dynamics 3.0
 * replace the major CGA text window options screens with wxWidgets dialogs
