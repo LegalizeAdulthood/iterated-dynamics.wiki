@@ -1,4 +1,4 @@
-# [Download Version 1.0](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.0.0)
+# [Download Version 1.1.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.1.1)
 
 This is the current release provided as a Windows Installer package and ZIP file.
 
@@ -6,42 +6,30 @@ This is the current release provided as a Windows Installer package and ZIP file
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## Iterated Dynamics 1.1
+## [Iterated Dynamics 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/4)
 
-* Incorporate code cleanups from other branches, but not any radical restructuring:
-  * replace use of `char*` strings with `std::string`
-  * name all the magic values with enums or `const`s
-  * localize variable declarations to their first use
-  * localize variables to `for` and `if` scope
-  * replace C-style casts with C++ cast operators
-  * replace fixed-size arrays with `std::vector`
-  * remove debug flag code
-* restore mouse support
-* fix [these issues](https://github.com/LegalizeAdulthood/iterated-dynamics/milestones/1.1)
-* deprecate legacy parameters:
-  * `askvideo`
-  * `minstack`
-  * `warn`
-  * `video`
+* ~~Remove all the integer fractal types and associated code paths~~
+  * ~~map all integer fractal types to their floating-point equivalent on image read~~
 * [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
 
-## Iterated Dynamics 2.0
-* separate UI from application logic
-* switch to OpenGL for all pixel and primitive rendering operations
-* switch UI from polling to event-driven
+## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3)
+
 * switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
-* eliminate integer math code?
-* restore sound support
-* get the minimal X11 code working similar to the way the Win32 code is working with a CGA color style 'text window' instead of curses
+* separate UI from application logic
+* switch UI from polling to event-driven
+* restore sound support?
+* switch to OpenGL for all pixel and primitive rendering operations?
 
 ## Iterated Dynamics 3.0
+
 * replace the major CGA text window options screens with wxWidgets dialogs
 * replace crazy homebrew complex types/math with C++ `std::complex<>`
 * replace homebrew bignum with boost multiple precision library with GNU GMP/mpfrcpp backend
 * lots of automated testing needed here to ensure that the math isn't messed up.  Maybe a clang refactoring tool could do some of the transformations.  Not sure.
 
 ## Iterated Dynamics 4.0
-* replace homebrew formula parser with one based on [Boost.Spirit](http://www.boost.org/doc/libs/1_57_0/libs/spirit/doc/html/index.html)
+
+* replace homebrew formula parser with one based on [Boost.Parser](https://www.boost.org/doc/libs/master/doc/html/parser.html)
 * recast existing fractal types as C++ algorithms operating on `std::complex<T>` to enable arbitrary precision on them
 * recast existing fractal types as GPU shaders
 
