@@ -1,4 +1,4 @@
-# [Download Version 1.1.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.1.1)
+# [Download Version 1.1.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.1.1) (February 6th, 2025)
 
 This is the current release provided as a Windows Installer package and ZIP file.
 
@@ -6,7 +6,7 @@ This is the current release provided as a Windows Installer package and ZIP file
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## [Iterated Dynamics 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/4)
+## [Iterated Dynamics 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/4) (March 3rd, 2025)
 
 * ~~Remove all the integer fractal types and associated code paths~~
   * ~~map all integer fractal types to their floating-point equivalent on image read~~
