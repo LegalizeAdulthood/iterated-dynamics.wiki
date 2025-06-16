@@ -1,4 +1,4 @@
-# [Download Version 1.1.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.1.1) (February 6th, 2025)
+# [Download Version 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.2.0) (March 4th, 2025)
 
 This is the current release provided as a Windows Installer package and ZIP file.
 
@@ -6,13 +6,11 @@ This is the current release provided as a Windows Installer package and ZIP file
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## [Iterated Dynamics 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/4) (March 3rd, 2025)
+## [Iterated Dynamics 1.3](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/5) (June 30th, 2025)
 
-* ~~Remove all the integer fractal types and associated code paths~~
-  * ~~map all integer fractal types to their floating-point equivalent on image read~~
-* [promote this project](https://github.com/rdp/open-source-how-to-popularize-your-project)
+* Interim bug fix release while working on 2.0
 
-## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3)
+## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3) (September 9th, 2025)
 
 * switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
 * separate UI from application logic
