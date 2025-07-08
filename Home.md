@@ -1,14 +1,10 @@
-# [Download Version 1.2](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.2.0) (March 4th, 2025)
+# [Download Version 1.3.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.3.1) (June 30th, 2025)
 
-This is the current release provided as a Windows Installer package and ZIP file.
+This is the current release provided as a Setup program, Windows Installer package and ZIP file.
 
 # Release Plan
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
-
-## [Iterated Dynamics 1.3](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/5) (June 30th, 2025)
-
-* Interim bug fix release while working on 2.0
 
 ## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3) (September 9th, 2025)
 
