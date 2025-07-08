@@ -6,7 +6,7 @@ This is the current release provided as a Setup program, Windows Installer packa
 
 The farther out a release is on this plan, the more flexible and vague are the goals.
 
-## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3) (September 9th, 2025)
+## [Iterated Dynamics 2.0](https://github.com/LegalizeAdulthood/iterated-dynamics/milestone/3) (November 2nd, 2025)
 
 * switch to a [wxWidgets](http://www.wxwidgets.org/) based UI with a 'CGA text window' wxWidgets component to handle the text screens
 * separate UI from application logic
