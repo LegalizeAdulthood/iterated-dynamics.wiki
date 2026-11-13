@@ -1,4 +1,4 @@
-# [Download Version 1.3.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.3.1) (June 30th, 2025)
+# [Download Version 1.4.1](https://github.com/LegalizeAdulthood/iterated-dynamics/releases/tag/v1.4.1) (June 20th, 2026)
 
 This is the current release provided as a Setup program, Windows Installer package and ZIP file.
 
